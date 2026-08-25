@@ -1,0 +1,12 @@
+# Secrets — never commit real credentials
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+node_modules/
+frontend/dist/
